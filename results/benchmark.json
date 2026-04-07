@@ -1,0 +1,20 @@
+{
+  "marked": "11",
+  "num_qubits": 2,
+  "classical": {
+    "index": 3,
+    "found": "11",
+    "queries": 4,
+    "elapsed_ms": 0.0
+  },
+  "quantum_statevector": {
+    "success_probability": 1.0,
+    "elapsed_ms": 0.0
+  },
+  "simulator": {
+    "backend": "statevector-sample",
+    "top_measurement": "11",
+    "shots": 2048,
+    "elapsed_ms": 0.0
+  }
+}
